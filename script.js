@@ -156,12 +156,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Кнопки «Поделиться»
+    // Кнопки «Поделиться»
   async function shareSite() {
     const shareData = {
       title: 'Молочная кухня «Какашура» — Махачкала',
       text: 'Свежее натуральное молоко, детский творожок и биолакт каждый день. Самовывоз: пр. Гамидова, 13.',
-      url: 'https://pages.dev'
+      url: 'https://github.io'
     };
 
     if (navigator.share) {
@@ -175,9 +175,10 @@ document.addEventListener('DOMContentLoaded', () => {
       await navigator.clipboard.writeText(shareData.url);
       showToast('Ссылка на сайт скопирована!');
     } catch (e) {
-      showToast('Ссылка: https://pages.dev');
+      showToast('Ссылка: https://github.io');
     }
   }
+
 
   document.getElementById('shareHeaderBtn')?.addEventListener('click', shareSite);
   document.getElementById('shareCardBtn')?.addEventListener('click', shareSite);
