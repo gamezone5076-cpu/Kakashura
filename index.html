@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Какашура — Молочная кухня в Махачкале</title>
+  <meta name="description" content="Свежее натуральное молоко, детский творожок, биолакт и кефир каждый день. Самовывоз в Махачкале: пр. Гамидова, 13.">
+  
+  <!-- Превью ссылки для WhatsApp и Telegram -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Молочная кухня «Какашура» — Махачкала">
+  <meta property="og:description" content="Свежий утренний привоз натуральной молочной продукции для детей и всей семьи. Самовывоз: пр. Гамидова, 13.">
+  <meta property="og:url" content="https://pages.dev">
+
+  <!-- Иконка во вкладке браузера -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://w3.org viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥛</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <header class="glass-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">КАКА<span>ШУРА</span></a>
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#location">Адрес</a>
+        <a href="#faq">Вопросы</a>
+        <button type="button" id="shareHeaderBtn" class="btn-glass btn-sm" title="Поделиться сайтом">📤</button>
+        <a href="#contact" class="btn-glass btn-sm">Корзина (<span id="cartCount">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="glass-badge">🥛 Свежий утренний привоз • Самовывоз в Махачкале</div>
+      <h1>Молочная кухня<br><span>«Какашура»</span></h1>
+      <p class="subtitle">Свежайшее молоко, нежный творожок, живой кефир и натуральная молочная продукция для детей и всей семьи каждый день.</p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn-primary">Выбрать продукты</a>
+        <a href="#location" class="btn-glass">пр. Гамидова, 13</a>
+      </div>
+    </section>
+
+    <section id="catalog" class="features container">
+      <h2 class="section-title">Свежий ассортимент</h2>
+
+      <div class="filter-bar">
+        <button type="button" class="filter-chip active" data-filter="all">Всё</button>
+        <button type="button" class="filter-chip" data-filter="kids">👶 Детям</button>
+        <button type="button" class="filter-chip" data-filter="family">🏡 Для всей семьи</button>
+      </div>
+
+      <div class="grid-3">
+        <article class="glass-card product-card" data-category="family">
+          <div class="icon">🥛</div>
+          <h3>Молоко цельное, 1 л</h3>
+          <p>Свежее утреннее фермерское молоко, без сухого молока и добавок.</p>
+          <div class="product-footer">
+            <span class="price">110 ₽</span>
+            <button type="button" class="btn-glass btn-sm add-btn" data-name="Молоко цельное (1 л)" data-price="110">+ В корзину</button>
+          </div>
+        </article>
+
+        <article class="glass-card product-card" data-category="kids">
+          <div class="icon">🍼</div>
+          <h3>Биолакт детский, 200 мл</h3>
+          <p>Нежный кисломолочный напиток для малышей и взрослых на живой закваске.</p>
+          <div class="product-footer">
+            <span class="price">65 ₽</span>
+            <button type="button" class="btn-glass btn-sm add-btn" data-name="Биолакт детский (200 мл)" data-price="65">+ В корзину</button>
+          </div>
+        </article>
+
+        <article class="glass-card product-card" data-category="kids">
+          <div class="icon">🥣</div>
+          <h3>Творожок нежный, 100 г</h3>
+          <p>Мягкий детский творожок без сахара, крахмала и консервантов.</p>
+          <div class="product-footer">
+            <span class="price">70 ₽</span>
+            <button type="button" class="btn-glass btn-sm add-btn" data-name="Творожок нежный (100 г)" data-price="70">+ В корзину</button>
+          </div>
+        </article>
+
+        <article class="glass-card product-card" data-category="kids family">
+          <div class="icon">🍶</div>
+          <h3>Кефир живой, 500 мл</h3>
+          <p>Классический свежий кефир на натуральных кефирных грибках.</p>
+          <div class="product-footer">
+            <span class="price">85 ₽</span>
+            <button type="button" class="btn-glass btn-sm add-btn" data-name="Кефир живой (500 мл)" data-price="85">+ В корзину</button>
+          </div>
+        </article>
+
+        <article class="glass-card product-card" data-category="family">
+          <div class="icon">🥄</div>
+          <h3>Сметана домашняя, 250 г</h3>
+          <p>Густая натуральная сметана из свежих сливок.</p>
+          <div class="product-footer">
+            <span class="price">130 ₽</span>
+            <button type="button" class="btn-glass btn-sm add-btn" data-name="Сметана домашняя (250 г)" data-price="130">+ В корзину</button>
+          </div>
+        </article>
+
+        <article class="glass-card product-card" data-category="family">
+          <div class="icon">🧈</div>
+          <h3>Масло сливочное, 200 г</h3>
+          <p>Натуральное крестьянское масло 82,5% из свежих сливок.</p>
+          <div class="product-footer">
+            <span class="price">240 ₽</span>
+            <button type="button" class="btn-glass btn-sm add-btn" data-name="Масло сливочное (200 г)" data-price="240">+ В корзину</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="benefits" class="features container">
+      <h2 class="section-title">Почему выбирают «Какашуру»</h2>
+      <div class="grid-3">
+        <article class="glass-card">
+          <div class="icon">🌿</div>
+          <h3>Чистый состав</h3>
+          <p>Только натуральное фермерское молоко и живые закваски. Без сухого молока и консервантов.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon">❄️</div>
+          <h3>Строгий контроль холода</h3>
+          <p>Соблюдаем температурный режим с момента производства до передачи заказа в руки покупателю.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon">🌅</div>
+          <h3>Всегда сегодняшнее</h3>
+          <p>Небольшие партии каждое утро — продукция не залеживается на полках.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="location" class="features container">
+      <h2 class="section-title">Где нас найти</h2>
+      <div class="grid-3">
+        <article class="glass-card">
+          <div class="icon">📍</div>
+          <h3>Адрес магазина</h3>
+          <p><strong>г. Махачкала, проспект Гамидова, 13</strong><br>Только самовывоз из магазина.</p>
+          <div class="card-actions">
+            <a href="https://yandex.ru" target="_blank" class="btn-glass btn-sm">Открыть на карте</a>
+          </div>
+        </article>
+        <article class="glass-card">
+          <div class="icon">🕒</div>
+          <h3>График работы</h3>
+          <p>Ежедневно с 08:30 до 20:00. Свежий утренний привоз поступает на витрину к открытию.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon">📞</div>
+          <h3>Связь с магазином</h3>
+          <p><strong>+7 (928) 045-53-35</strong><br>Звонки и WhatsApp по наличию и заказам.</p>
+          <div class="card-actions row-actions">
+            <a href="tel:+79280455335" class="btn-glass btn-sm">Позвонить</a>
+            <button type="button" id="shareCardBtn" class="btn-glass btn-sm">Поделиться</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="features container">
+      <h2 class="section-title">Частые вопросы</h2>
+      <div class="faq-list">
+        <details class="glass-card faq-item">
+          <summary>Во сколько привозят свежую продукцию?</summary>
+          <p>Свежий привоз поступает в магазин каждое утро к 08:30. Рекомендуем оформлять заказ заранее, так как партии разбирают быстро.</p>
+        </details>
+        <details class="glass-card faq-item">
+          <summary>Есть ли доставка на дом?</summary>
+          <p>Нет, мы работаем только на самовывоз из нашего магазина по адресу: г. Махачкала, проспект Гамидова, 13, чтобы гарантировать строгий температурный режим и свежесть каждого продукта.</p>
+        </details>
+        <details class="glass-card faq-item">
+          <summary>Какие сроки хранения у молочной кухни?</summary>
+          <p>Вся продукция натуральная и без консервантов: детский творожок и биолакт хранятся 3–5 суток в холодильнике при температуре от +2 до +6 °C.</p>
+        </details>
+        <details class="glass-card faq-item">
+          <summary>Как происходит оплата при самовывозе?</summary>
+          <p>Вы оформляете заказ на сайте, мы собираем ваш пакет к приходу, а оплатить можно на месте в магазине картой, переводом или наличными.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <div class="glass-card contact-box">
+        <div class="pickup-pill">🏪 Самовывоз: г. Махачкала, пр. Гамидова, 13</div>
+        <h2>Оформить заказ</h2>
+        <p>Добавьте товары в корзину из каталога выше, и мы соберём свежий набор к вашему приходу.</p>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="userName" placeholder="Ваше имя" required>
+          <input type="text" id="userContact" placeholder="Ваш телефон для связи" required>
+          <textarea id="userOrder" rows="3" placeholder="Ваша корзина (товары добавляются при нажатии «+ В корзину»)"></textarea>
+          <div id="orderTotal" class="order-total">Итого: 0 ₽</div>
+          <button type="submit" class="btn-primary">Оформить заказ в WhatsApp</button>
+          <button type="button" id="clearCartBtn" class="btn-glass btn-sm">Очистить корзину</button>
+        </form>
